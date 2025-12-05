@@ -1,0 +1,4 @@
+body { font-family: "Inter", Arial, sans-serif; }
+.card-dashboard { border-radius: 12px; transition: transform .18s; }
+.card-dashboard:hover { transform: translateY(-4px); }
+.navbar-brand { font-size: 1.25rem; }
